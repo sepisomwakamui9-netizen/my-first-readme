@@ -1,2 +1,13 @@
 # my-first-readme
-I’m sepiso mwakamui am a second year ict student 
+# disecpition
+I’m sepiso mwakamui a second year ict student i love coding
+# installation instructions
+simply clone the repositiry and open the readme file in my markdown or github
+# usage 
+this readme file serve as template for docunenting project on gihub. you can use it as a starting point of the project.
+# contribution guidance
+# license 
+MIT 
+# author 
+sepiso mwakamui
+sepisomwakamui90@gmail.com 
